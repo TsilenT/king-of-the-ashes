@@ -1,2 +1,2 @@
-# king-of-the-ashes
-A noncommercial foundry puzzle: build a timber scaffold before the fire reaches the bell.
+# King of the Ashes
+A free, noncommercial three-stage foundry puzzle. Build a connected scaffold to the bell while the fire advances. Stone ledges are anchors, iron braces survive fire, and water buys extra moves. The game uses no dependencies; serve this folder as a static site. GitHub Pages should serve the repository root, with fire.stevets.ai as its custom domain. The soundtrack is credited separately and is not licensed with the source code.

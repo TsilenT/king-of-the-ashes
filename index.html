@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#161713"><title>King of the Ashes</title>
+<meta name="theme-audio" content="./theme.mp3">
+<link rel="stylesheet" href="./style.css">
+<main><header><div><p class="kicker">A FOUNDRY PUZZLE</p><h1>King of the Ashes</h1></div><button id="music" aria-pressed="true">Music on</button></header>
+<div class="mission"><div><span id="chapter"></span><h2 id="name"></h2></div><button id="restart">Restart</button></div>
+<div class="play"><div class="frame"><div class="grid" id="board" role="group" aria-label="Tower grid"></div><div class="heat" id="heat" aria-hidden="true"></div>
+<div class="veil" id="veil"><div><span class="kicker">THE NIGHT SHIFT</span><h2 id="endTitle">Reach the bell.</h2><p id="endText">Connect each stone ledge from bottom to top, then reach the bell before the fire. No timing tricks: choose your piece, inspect its fit, then build.</p><button class="hot" id="start">Start climb</button></div></div></div>
+<aside><div class="firestat"><span>FIRE RISES IN</span><strong id="moves"></strong><small id="clock"></small></div><div class="palette"><button id="timber" aria-pressed="true"><i class="wood"></i><span>Timber <small id="length"></small></span></button><button id="stone" aria-pressed="false"><i class="iron"></i><span>Iron brace <small id="iron"></small></span></button><button id="rotate">Rotate</button><button id="water">Water <span id="waterCount"></span></button></div>
+<p class="hint">Connect the hollow diamonds in order to unlock new ledges. Wood below the fire line burns; pieces cut off from a ledge collapse. Iron survives.</p></aside></div>
+<div class="commit"><p id="note" role="status">Select a square to preview.</p><button id="build" class="hot" disabled>Build</button></div>
+<footer>Tap a square to preview · R rotates · Enter builds <span>Theme: “King of the Ashes” by GarboBeats, made with Suno</span></footer></main>
+<script type="module" src="./game.mjs"></script>
+</html>
